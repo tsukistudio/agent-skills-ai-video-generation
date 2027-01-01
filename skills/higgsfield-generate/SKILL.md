@@ -322,3 +322,15 @@ Load on demand:
 - `references/marketing-brand-kits.md` — brand kits (fetch from URL, list, get)
 - `references/marketing-dtc-ads.md` — DTC Ads Engine (`dtc-ads generate`)
 - `references/marketing-modes.md` — every Marketing Studio mode
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `higgsfield-brandkit` → `references/merged-higgsfield-brandkit.md`
+- `higgsfield-faceless-video` → `references/merged-higgsfield-faceless-video.md`
+- `higgsfield-marketplace-cards` → `references/merged-higgsfield-marketplace-cards.md`
+- `higgsfield-product-photoshoot` → `references/merged-higgsfield-product-photoshoot.md`
+- `higgsfield-soul-id` → `references/merged-higgsfield-soul-id.md`
+- `higgsfield-video-explainer` → `references/merged-higgsfield-video-explainer.md`
+- `higgsfield-websites` → `references/merged-higgsfield-websites.md`
+- `higgsfield-youtube-thumbnail` → `references/merged-higgsfield-youtube-thumbnail.md`

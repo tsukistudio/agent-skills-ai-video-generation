@@ -41,7 +41,7 @@ lebih masuk akal di GPU (mis. Colab) daripada VM lokal yang lambat.
 
 ## Hubungan dengan skill lokal
 
-- Untuk visual brand produk/channel edukasi yang cukup sekali generate, jalur
+- Untuk visual KinanFresh/Tsuki Studio yang cukup sekali generate, jalur
   image generation biasa lebih cepat; ComfyUI dipilih saat butuh workflow
   berulang yang konsisten (karakter sama, batch variasi, video Wan/LTX).
 - Hasil generate tetap dirakit jadi video final dengan `short-form-ffmpeg-cookbook`
