@@ -406,3 +406,11 @@ Related: `varg-ai` (setup, model catalog, basics), `varg-character-design` (shee
 wording), `varg-consistent-characters` (multi-scene ads with actors), `varg-previz` and `threejs-animatic` (3D
 blocking, v2v packs), `varg-mockups` (still boards), `kling-4-prompting`, `varg-music-video`, `varg-video-editing`,
 `video-skills` (bekas `how-to-make-ai-video`, lihat references/merged-how-to-make-ai-video.md di skill itu) (find a ready skill for a format).
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `varg-ai` → `references/merged-varg-ai.md`
+- `varg-previz` → `references/merged-varg-previz.md`
+- `varg-consistent-characters` → `references/merged-varg-consistent-characters.md`
+- `varg-product-lock` → `references/merged-varg-product-lock.md`
