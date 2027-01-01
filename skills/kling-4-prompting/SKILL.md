@@ -252,3 +252,9 @@ The first try failed: three stills and a three-shot `multi_prompt` with a change
 ## Related skills
 
 `kling-4-keyframe-film` (a short film or music video with this method), `kling-4-action-montage` (dance, sport tricks, chases in 30 s), `varg-character-design` (character sheets), `varg-consistent-characters`, `varg-ai` (models and prices). Prompts shown in the source video: `references/prompts-from-the-video.md`.
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `kling-4-action-montage` → `references/merged-kling-4-action-montage.md`
+- `kling-4-keyframe-film` → `references/merged-kling-4-keyframe-film.md`
